@@ -154,6 +154,14 @@ Wichtig ist das Wiedererkennen der bereits zuvor ausgebildeten markanten Kursmar
 
 **Hinweis:** Das erneute Hoch liegt in diesem Beispiel ungefähr bei 14:50 Uhr und damit knapp außerhalb des Strategiezeitfensters (09:30–14:48 Uhr). Der Chart dient als Musterbeispiel; das Zeitfenster bleibt unverändert. Die Uhrzeiten und Kursmarken sind aus dem Chart näherungsweise abgelesen.
 
+### Referenzchart 6 – Markantes Hoch um 13:30 Uhr
+
+![Referenzchart 6](vormittag-referenzchart-06.png)
+
+Der DAX erholt sich nach einem deutlichen Vormittagstief und erreicht um 13:30 Uhr ein markantes lokales Hoch. Es ist kein neues Tageshoch, aber die Kombination aus deutlichem Anstieg, Mountain-Ansatz und auffälliger Uhrzeit macht das Muster interessant.
+
+**Soll-Ergebnis: Bei vergleichbarem Muster gegebenenfalls ALARM (SHORT).** Nicht auf einen bestätigten Abwärtstrend warten.
+
 ## Erklärungen und Beobachtungen
 
 **Wichtig: Lieber weniger als mehr.** Wir suchen Einstiege, nach denen der Kurs in die richtige Richtung läuft. Wie weit der Kurs anschließend fällt, ist für die erste Beurteilung der Signalqualität zunächst egal. Ziel ist eine hohe Richtungsqualität, nicht eine möglichst große Anzahl von Alarmen.
