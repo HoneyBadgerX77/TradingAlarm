@@ -85,6 +85,25 @@ Das nennen wir einen **Mountain**. Es handelt sich nicht um ein neues Tageshoch,
 
 Der Nasdaq dient hier als Vergleichsbeispiel für die Erkennung des Mountains. Der eigentliche Handelsmarkt dieser Strategie bleibt der DAX40.
 
+### Referenzchart 2 – Markantes Hoch nach deutlichem Anstieg
+
+![Referenzchart 2](vormittag-referenzchart-02.webp)
+
+#### Nasdaq – 12:48 Uhr (im Chart: 12:47 Uhr)
+
+Ein markantes Hoch um 12:48 Uhr mit deutlichem Anstieg im Vorfeld, obwohl der Chart zuvor bereits gut gelaufen ist.
+
+Wichtig ist hier nicht nur das Hoch selbst, sondern die Kombination aus:
+
+- auffälliger Uhrzeit
+- deutlichem Anstieg vor dem Hoch
+- markanter Hochpunkt im laufenden Tagesverlauf
+- Kurs kommt an einer interessanten Stelle an, obwohl der Markt vorher bereits Strecke gemacht hat
+
+Das Muster zeigt: Auch wenn der Chart vorher schon gut gelaufen ist, kann ein weiteres markantes Hoch zu einer auffälligen Uhrzeit ein gutes SHORT-Signal sein.
+
+**Soll-Ergebnis im Referenzchart: ALARM (SHORT).**
+
 ## Erklärungen und Beobachtungen
 
 **Wichtig: Lieber weniger als mehr.** Wir suchen Einstiege, nach denen der Kurs in die richtige Richtung läuft. Wie weit der Kurs anschließend fällt, ist für die erste Beurteilung der Signalqualität zunächst egal. Ziel ist eine hohe Richtungsqualität, nicht eine möglichst große Anzahl von Alarmen.
