@@ -104,6 +104,22 @@ Das Muster zeigt: Auch wenn der Chart vorher schon gut gelaufen ist, kann ein we
 
 **Soll-Ergebnis im Referenzchart: ALARM (SHORT).**
 
+### Referenzchart 3 – Wiederkehrende Hochs und Mountains (Musterbeispiel)
+
+![Referenzchart 3](vormittag-referenzchart-03.png)
+
+Erkenne das Muster. Wenn so etwas in der Art wieder vorkommt, gegebenenfalls alarmieren.
+
+- **08:55 Uhr:** Markantes erstes Hoch (laut Bildmarkierung).
+- **11:45 Uhr:** Schöner Mountain nach einem deutlichen Anstieg vom vorherigen Tief.
+- **15:58 Uhr:** Weiterer schöner Mountain nach einem deutlichen Anstieg.
+
+Die wiederkehrenden markanten Hochpunkte und Mountain-Formationen sowie ihre Uhrzeiten sind besonders zu beachten. Auch in einem insgesamt fallenden Tagesverlauf können solche Erholungsbewegungen interessante Muster ergeben. Ein neues Tageshoch ist dafür nicht zwingend erforderlich.
+
+**Hinweis zu den Uhrzeiten:** 08:55 und 15:58 Uhr liegen außerhalb des Strategiezeitfensters von 09:30 bis 14:48 Uhr und dienen ausschließlich als Musterbeispiele. 11:45 Uhr liegt innerhalb des Zeitfensters und in zeitlicher Nähe zu xx:48. Das Handelszeitfenster bleibt unverändert. In der ursprünglichen Erklärung wurde für das erste Hoch 09:55 Uhr genannt; die Bildmarkierung lautet jedoch 08:55 Uhr.
+
+**Soll-Ergebnis: Bei vergleichbaren Mustern innerhalb des Strategiezeitfensters gegebenenfalls ALARM (SHORT).** Die spätere Kursentwicklung darf bei der Live-Erkennung nicht vorausgesetzt werden.
+
 ## Erklärungen und Beobachtungen
 
 **Wichtig: Lieber weniger als mehr.** Wir suchen Einstiege, nach denen der Kurs in die richtige Richtung läuft. Wie weit der Kurs anschließend fällt, ist für die erste Beurteilung der Signalqualität zunächst egal. Ziel ist eine hohe Richtungsqualität, nicht eine möglichst große Anzahl von Alarmen.
