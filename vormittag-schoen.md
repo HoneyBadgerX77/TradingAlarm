@@ -87,7 +87,7 @@ Der Nasdaq dient hier als Vergleichsbeispiel für die Erkennung des Mountains. D
 
 ### Referenzchart 2 – Markantes Hoch nach deutlichem Anstieg
 
-![Referenzchart 2](vormittag-referenzchart-02.webp)
+![Referenzchart 2](vormittag-referenzchart-02.png)
 
 #### Nasdaq – 12:48 Uhr (im Chart: 12:47 Uhr)
 
