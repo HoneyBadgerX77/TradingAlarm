@@ -120,6 +120,21 @@ Die wiederkehrenden markanten Hochpunkte und Mountain-Formationen sowie ihre Uhr
 
 **Soll-Ergebnis: Bei vergleichbaren Mustern innerhalb des Strategiezeitfensters gegebenenfalls ALARM (SHORT).** Die spätere Kursentwicklung darf bei der Live-Erkennung nicht vorausgesetzt werden.
 
+### Referenzchart 4 – Markante Uhrzeiten im DAX und Nasdaq
+
+![Referenzchart 4](vormittag-referenzchart-04.png)
+
+Ein weiteres Musterbeispiel für markante Uhrzeiten.
+
+- **DAX40 – 12:58 Uhr:** Markantes lokales Hoch nach einer deutlichen Erholung vom vorherigen Tief.
+- **Nasdaq – 12:55 Uhr:** Vergleichbares lokales Hoch nach einem kräftigen Anstieg vom vorherigen Tief.
+
+Beide Märkte erreichen nahezu zeitgleich markante Hochpunkte, kurz vor 13:00 Uhr. Achte auf ähnliche Chartformationen in Verbindung mit der Uhrzeit. Es muss sich nicht um ein neues Tageshoch handeln.
+
+12:55 und 12:58 Uhr werden hier als zusätzliche Beobachtungszeiten dokumentiert, nicht als automatisch gültige Alarmzeiten. Der Nasdaq dient als Vergleichsbeispiel; die Strategie bleibt auf den DAX40 beschränkt.
+
+**Soll-Ergebnis: Bei einem vergleichbaren Muster gegebenenfalls ALARM (SHORT).** Weniger ist mehr. Die spätere Kursentwicklung darf bei der Live-Analyse nicht vorausgesetzt werden.
+
 ## Erklärungen und Beobachtungen
 
 **Wichtig: Lieber weniger als mehr.** Wir suchen Einstiege, nach denen der Kurs in die richtige Richtung läuft. Wie weit der Kurs anschließend fällt, ist für die erste Beurteilung der Signalqualität zunächst egal. Ziel ist eine hohe Richtungsqualität, nicht eine möglichst große Anzahl von Alarmen.
