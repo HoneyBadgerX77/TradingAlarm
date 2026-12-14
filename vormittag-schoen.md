@@ -59,4 +59,34 @@ Innerhalb des Zeitfensters von 09:30 bis 14:48 Uhr:
 
 ## Referenzcharts
 
+### Referenzchart 1 – KASTEN, markante Kursmarke und Mountain
+
+![Referenzchart 1](vormittag-referenzchart-01.png)
+
+#### DAX40 – 10:18 Uhr: KASTEN
+
+Ein schönes neues Tageshoch um 10:18 Uhr mit deutlichem Abstand zum bisherigen Hoch (siehe gelber Kasten im Chart).
+
+Wir nennen diesen Unterschied zwischen dem bisherigen Hoch und dem neuen Hoch **KASTEN**. Besonders interessant ist die Kombination aus neuem Tageshoch, deutlichem Abstand zum bisherigen Hoch und auffälliger Uhrzeit (xx:18).
+
+**Soll-Ergebnis im Referenzchart: ALARM (SHORT).**
+
+#### DAX40 – 13:05 Uhr: Markante Kursmarke
+
+Ein schönes neues lokales Hoch um 13:05 Uhr. **Achtung: Es ist kein neues Tageshoch!** Vom letzten Tief aus ist der Kurs deutlich gestiegen und erreicht eine markante Stelle des bisherigen Tagesverlaufs – und das genau um 13:05 Uhr.
+
+**Soll-Ergebnis im Referenzchart: ALARM (SHORT).**
+
+#### Nasdaq – 12:48 Uhr: Mountain
+
+Das nennen wir einen **Mountain**. Es handelt sich nicht um ein neues Tageshoch, sondern um eine schöne bergförmige Kursformation, die nach einem deutlichen Anstieg um 12:48 Uhr eine markante Stelle erreicht.
+
+**Soll-Ergebnis im Referenzchart: ALARM (SHORT).**
+
+Der Nasdaq dient hier als Vergleichsbeispiel für die Erkennung des Mountains. Der eigentliche Handelsmarkt dieser Strategie bleibt der DAX40.
+
 ## Erklärungen und Beobachtungen
+
+**Wichtig: Lieber weniger als mehr.** Wir suchen Einstiege, nach denen der Kurs in die richtige Richtung läuft. Wie weit der Kurs anschließend fällt, ist für die erste Beurteilung der Signalqualität zunächst egal. Ziel ist eine hohe Richtungsqualität, nicht eine möglichst große Anzahl von Alarmen.
+
+Die markierten Hochpunkte sind historische Soll-Beispiele. Bei der Live-Analyse darf die spätere Abwärtsbewegung nicht als Voraussetzung oder Bestätigung verwendet werden.
