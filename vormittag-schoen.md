@@ -135,6 +135,25 @@ Beide Märkte erreichen nahezu zeitgleich markante Hochpunkte, kurz vor 13:00 Uh
 
 **Soll-Ergebnis: Bei einem vergleichbaren Muster gegebenenfalls ALARM (SHORT).** Weniger ist mehr. Die spätere Kursentwicklung darf bei der Live-Analyse nicht vorausgesetzt werden.
 
+### Referenzchart 5 – Markantes Hoch erneut erreicht
+
+![Referenzchart 5](vormittag-referenzchart-05.png)
+
+#### DAX40 – Erneutes Erreichen eines markanten Tageshochs
+
+Gegen 10:20 Uhr bildet der DAX ein markantes Vormittagshoch im Bereich von 25.450 Punkten. Nach einem deutlichen Rückgang und einer längeren Erholungsbewegung erreicht der Kurs gegen 14:50 Uhr erneut den Bereich dieses Hochs und überschreitet es geringfügig (siehe rote Linie).
+
+Wichtig ist das Wiedererkennen der bereits zuvor ausgebildeten markanten Kursmarke. Das frühere Hoch dient als Orientierung für die Analyse des aktuellen Anstiegs.
+
+- Ein deutliches Hoch wurde bereits im Tagesverlauf ausgebildet.
+- Der Kurs hat sich zwischenzeitlich deutlich davon entfernt.
+- Nach einem erneuten Anstieg erreicht der Kurs wieder ungefähr das Niveau des vorherigen Hochs.
+- Ein exakt identischer Kursstand ist nicht erforderlich.
+
+**Soll-Ergebnis: Bei einem vergleichbaren Muster innerhalb des Strategiezeitfensters gegebenenfalls ALARM (SHORT).** Nicht erst auf einen bestätigten Abwärtstrend warten.
+
+**Hinweis:** Das erneute Hoch liegt in diesem Beispiel ungefähr bei 14:50 Uhr und damit knapp außerhalb des Strategiezeitfensters (09:30–14:48 Uhr). Der Chart dient als Musterbeispiel; das Zeitfenster bleibt unverändert. Die Uhrzeiten und Kursmarken sind aus dem Chart näherungsweise abgelesen.
+
 ## Erklärungen und Beobachtungen
 
 **Wichtig: Lieber weniger als mehr.** Wir suchen Einstiege, nach denen der Kurs in die richtige Richtung läuft. Wie weit der Kurs anschließend fällt, ist für die erste Beurteilung der Signalqualität zunächst egal. Ziel ist eine hohe Richtungsqualität, nicht eine möglichst große Anzahl von Alarmen.
