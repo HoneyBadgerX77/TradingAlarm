@@ -25,6 +25,20 @@ Folgende Chartkonstellationen sind interessant:
 
 Analysiere ausschließlich den bis zum aktuellen Zeitpunkt sichtbaren Chartverlauf. Die späteren Kursbewegungen dürfen bei der Beurteilung keine Rolle spielen.
 
+## MOUNTAIN – PRIORITÄTSREGEL
+
+Ein Mountain ist besonders interessant, wenn folgende drei Kriterien gemeinsam überzeugend erfüllt sind:
+
+1. Deutlicher vorheriger Kursanstieg vom letzten relevanten Tief.
+2. Erreichen einer bereits bekannten markanten Hochregion oder Kursmarke des Tages. Ein neues Tageshoch oder ein exakt identischer Kursstand ist nicht erforderlich.
+3. Auffällige Uhrzeit gemäß den nachfolgenden Regeln.
+
+Sind alle drei Kriterien überzeugend erfüllt, ist das Muster als hochwertiger SHORT-Alarmkandidat einzustufen. Ein noch steigender Kurs, fehlende sichtbare Erschöpfung oder eine noch nicht begonnene Abwärtsbewegung sind für sich genommen keine Ausschlussgründe. Warte nicht auf die Bestätigung eines Abwärtstrends und verlange keine vollständig ausgebildete rechte Mountain-Flanke.
+
+Ein früherer Alarm darf die Erkennung und Bewertung eines späteren, deutlich besseren Hochpunkts nicht grundsätzlich verhindern. Bewerte die neue Konstellation eigenständig.
+
+Bewerte ausschließlich die bis zum jeweiligen Analysezeitpunkt sichtbaren Informationen. Die spätere Kursentwicklung darf weder vorausgesetzt noch zur nachträglichen Begründung eines Live-Alarms verwendet werden. Die übrigen Strategieregeln, das Handelszeitfenster, der DAX40 als einziger Handelsmarkt und der Grundsatz Qualität vor Quantität bleiben bestehen.
+
 ## Auffällige Uhrzeiten
 
 **ACHTUNG:** Wir haben herausgefunden, dass es zu bestimmten Uhrzeiten Auffälligkeiten gibt. Achte deshalb besonders auf die Uhrzeiten.
