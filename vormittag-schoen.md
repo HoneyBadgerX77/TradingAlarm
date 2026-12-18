@@ -25,6 +25,12 @@ Folgende Chartkonstellationen sind interessant:
 
 Analysiere ausschließlich den bis zum aktuellen Zeitpunkt sichtbaren Chartverlauf. Die späteren Kursbewegungen dürfen bei der Beurteilung keine Rolle spielen.
 
+## VERBINDLICHE ALARMREGEL – KASTEN UND MOUNTAIN
+
+Diese Regel hat Vorrang vor einer allgemeinen Forderung nach Erschöpfung oder Umkehrbestätigung. Bei überzeugender Musterübereinstimmung (deutlicher vorheriger Anstieg, markantes neues Tageshoch oder markante Hochregion und auffällige Uhrzeit) lautet das Ergebnis **ALARM (SHORT)**, nicht lediglich Alarmkandidat. Eine sichtbare Erschöpfung, Abwärtsbewegung, rechte Mountain-Flanke oder bestätigte Trendumkehr ist ausdrücklich NICHT erforderlich. Anhaltende Aufwärtsdynamik allein darf weder zur Abwertung der Signalqualität noch zu KEIN ALARM führen. Auch unmittelbar vor einer auffälligen Minute (z. B. 12:37 vor 12:38) kann das Signal bereits gültig sein.
+
+Konkretes Soll-Beispiel: DAX40 am 18.12.2026 um 12:37 Uhr, 25.364 Punkte, vorheriges lokales Tief ca. 25.280 Punkte, neues sichtbares Tageshoch rund 25 Punkte über dem vorherigen Vormittagshoch. Muster: KASTEN / TAGESHOCH / MOUNTAIN im Aufbau. **Soll-Ergebnis: ALARM (SHORT)** aufgrund des bis dahin sichtbaren Musters, unabhängig vom späteren Kursverlauf. Dies ist eine Musterregel, keine Garantie einer Kursumkehr.
+
 ## MOUNTAIN – PRIORITÄTSREGEL
 
 Ein Mountain ist besonders interessant, wenn folgende drei Kriterien gemeinsam überzeugend erfüllt sind:
@@ -33,7 +39,7 @@ Ein Mountain ist besonders interessant, wenn folgende drei Kriterien gemeinsam �
 2. Erreichen einer bereits bekannten markanten Hochregion oder Kursmarke des Tages. Ein neues Tageshoch oder ein exakt identischer Kursstand ist nicht erforderlich.
 3. Auffällige Uhrzeit gemäß den nachfolgenden Regeln.
 
-Sind alle drei Kriterien überzeugend erfüllt, ist das Muster als hochwertiger SHORT-Alarmkandidat einzustufen. Ein noch steigender Kurs, fehlende sichtbare Erschöpfung oder eine noch nicht begonnene Abwärtsbewegung sind für sich genommen keine Ausschlussgründe. Warte nicht auf die Bestätigung eines Abwärtstrends und verlange keine vollständig ausgebildete rechte Mountain-Flanke.
+Sind alle drei Kriterien überzeugend erfüllt, ist bei überzeugender Musterübereinstimmung gemäß der verbindlichen Alarmregel ALARM (SHORT) auszugeben. Ein noch steigender Kurs, fehlende sichtbare Erschöpfung oder eine noch nicht begonnene Abwärtsbewegung sind für sich genommen keine Ausschlussgründe. Warte nicht auf die Bestätigung eines Abwärtstrends und verlange keine vollständig ausgebildete rechte Mountain-Flanke.
 
 Ein früherer Alarm darf die Erkennung und Bewertung eines späteren, deutlich besseren Hochpunkts nicht grundsätzlich verhindern. Bewerte die neue Konstellation eigenständig.
 
